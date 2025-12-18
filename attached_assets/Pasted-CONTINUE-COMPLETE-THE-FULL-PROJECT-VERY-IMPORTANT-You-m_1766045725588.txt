@@ -1,0 +1,179 @@
+CONTINUE & COMPLETE THE FULL PROJECT (VERY IMPORTANT)
+
+You must build a COMPLETE end-to-end system.
+If any part is missing, the solution is INVALID.
+
+🔴 ADMIN PANEL REQUIREMENT (MUST BE INCLUDED)
+
+The Admin Panel is MANDATORY and must be fully built and completed.
+
+If an Admin Panel already exists:
+
+Do NOT delete it
+
+Do NOT redesign it
+
+Extend and complete it if anything is missing
+
+If any admin feature is missing:
+
+You must build it now
+
+You must connect it with backend and database
+
+🥇 PRIORITY 1 — ADMIN PANEL (FIRST & FULL)
+
+The Admin Panel must include ALL of the following:
+
+Admin Authentication
+
+Secure admin login/logout
+
+JWT-based authentication
+
+Protected admin routes
+
+Admin Management Features
+
+Admin must be able to ADD / UPDATE / DELETE:
+
+Categories
+
+Cakes
+
+Flavours
+
+Designs
+
+Payment Methods (JazzCash, EasyPaisa, Bank, etc.)
+
+Admin Controls
+
+Set daily order capacity
+
+Set priority (urgent) order fee
+
+Enable / disable payment methods
+
+Admin Order Management
+
+View all orders
+
+View customer details
+
+View custom cake images uploaded by customers
+
+Read customer descriptions/instructions
+
+Update order status
+
+Cancel any order
+
+Reschedule delivery dates
+
+❌ Admin panel must NOT be partial
+❌ Dummy admin logic is NOT allowed
+
+1️⃣ REQUIRED ACTIONS (MANDATORY)
+✅ Use Existing Admin Panel (If Present)
+
+Keep the current Admin Panel
+
+Complete any missing features
+
+Connect it to:
+
+Main backend
+
+Database
+
+Customer-facing website
+
+All admin actions must reflect on the customer site in real time.
+
+❌ Do NOT create a separate admin panel
+❌ Do NOT disconnect existing admin logic
+
+2️⃣ BUILD THE REMAINING SYSTEM (CUSTOMER SIDE)
+
+You must build the full customer website, including:
+
+Customer homepage
+
+Cake listing by categories (data from admin panel)
+
+Custom Cake Request page:
+
+Image upload
+
+Text description
+
+Checkout & order placement
+
+Order tracking page
+
+3️⃣ CONNECT ADMIN ↔ CUSTOMER (VERY IMPORTANT)
+
+Categories added by admin must appear on customer site
+
+Cakes added/updated by admin must appear on customer site
+
+Payment methods managed by admin must appear at checkout
+
+Orders placed by customers must appear in admin dashboard
+
+Custom cake images & descriptions must be visible to admin
+
+4️⃣ DATABASE & API LINKING
+
+Use ONE shared database for:
+
+Admin panel
+
+Customer website
+
+Shared collections must include:
+
+Users
+
+Categories
+
+Cakes
+
+Orders
+
+Payments
+
+CustomCakeRequests
+
+All collections must have proper relationships.
+
+5️⃣ AUTH & FLOW FIXES (CRITICAL)
+
+Fix all authentication issues
+
+Prevent 401 Unauthorized errors
+
+Require login before checkout
+
+Orders must always be linked to payments
+
+No order without payment record
+
+6️⃣ DEPLOYMENT RULE (NON-NEGOTIABLE)
+
+Project must be:
+
+GitHub ready
+
+Directly deployable to Vercel
+
+No Replit-only dependencies
+
+No manual changes after deployment
+
+🔴 FINAL WARNING (MUST FOLLOW)
+
+If the system is NOT fully connected end-to-end
+(Admin → Backend → Database → Customer Website),
+the solution is INVALID and UNACCEPTABLE.
